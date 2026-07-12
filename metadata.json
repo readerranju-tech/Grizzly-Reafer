@@ -1,0 +1,11 @@
+{
+  "name": "Remix: Pantau Pancing",
+  "description": "Dashboard pemantauan real-time terpadu untuk 20 perangkat Android anak dengan pencerimanan layar, GPS akurat, audio real-time, perekaman, riwayat panggilan, dan notifikasi semua aplikasi.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
